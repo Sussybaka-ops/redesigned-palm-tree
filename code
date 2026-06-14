@@ -1,1 +1,5 @@
 print("hi")
+import random as r
+i=r.randint(6,7)
+print(i)
+print("67 lol")
